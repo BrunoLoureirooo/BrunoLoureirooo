@@ -27,17 +27,11 @@ After being a full stack developer for about a year, I decided to abandon my sta
 **Platform and infrastructure**<br>
 <img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,docker,cloudflare,aws&perline=6" alt="Kubernetes, Terraform, Ansible, Docker, Cloudflare, AWS"><img src="assets/argocd.svg" width="48" height="48" hspace="3" alt="ArgoCD"><img src="assets/helm.svg" width="48" height="48" hspace="3" alt="Helm">
 
-<sub>Talos</sub>
-
 **Operating systems**<br>
 <img src="https://skillicons.dev/icons?i=linux,apple&perline=2" alt="Linux, macOS">
 
-<sub>Arch Linux</sub>
-
 **Frameworks and tools**<br>
 <img src="https://skillicons.dev/icons?i=dotnet,angular,vue,astro,laravel&perline=5" alt=".NET, Angular, Vue, Astro, Laravel">
-
-<sub>Celery · Playwright</sub>
 
 </div>
 
