@@ -22,15 +22,20 @@ After being a full stack developer for about a year, I decided to abandon my sta
 <div align="center">
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=ts,js,py,cs,java,php,bash,lua&perline=8" alt="TypeScript, JavaScript, Python, C#, Java, PHP, Bash, Lua">
+<img src="https://skillicons.dev/icons?i=cs,py,java,ts&perline=4" alt="C#, Python, Java, TypeScript">
 
 **Platform and infrastructure**<br>
-<img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,docker,githubactions,cloudflare,linux,nginx&perline=8" alt="Kubernetes, Terraform, Ansible, Docker, GitHub Actions, Cloudflare, Linux, nginx">
+<img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,docker,cloudflare,aws&perline=6" alt="Kubernetes, Terraform, Ansible, Docker, Cloudflare, AWS"><img src="assets/argocd.svg" width="48" height="48" hspace="3" alt="ArgoCD"><img src="assets/helm.svg" width="48" height="48" hspace="3" alt="Helm">
 
-<sub>Talos · ArgoCD · Helm · Arch Linux</sub>
+<sub>Talos</sub>
+
+**Operating systems**<br>
+<img src="https://skillicons.dev/icons?i=linux,apple&perline=2" alt="Linux, macOS">
+
+<sub>Arch Linux</sub>
 
 **Frameworks and tools**<br>
-<img src="https://skillicons.dev/icons?i=dotnet,angular,vue,astro,django,laravel,vitest&perline=7" alt=".NET, Angular, Vue, Astro, Django, Laravel, Vitest">
+<img src="https://skillicons.dev/icons?i=dotnet,angular,vue,astro,laravel&perline=5" alt=".NET, Angular, Vue, Astro, Laravel">
 
 <sub>Celery · Playwright</sub>
 
