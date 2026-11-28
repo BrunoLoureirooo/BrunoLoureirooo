@@ -51,21 +51,9 @@ After being a full stack developer for about a year, I decided to abandon my sta
       <sub>Kubernetes · ArgoCD · Ansible · GitHub Actions</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/BrunoLoureirooo/post-call-processor"><b>post-call-processor</b></a><br>
-      Hackathon prototype rebuilt as a production-shaped system with horizontally scaled Celery workers, one task per pod for GPU-bound LLM inference.<br>
-      <sub>Python · Celery · Docker</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <a href="https://github.com/BrunoLoureirooo/Enterprise-Ticket-Management"><b>Enterprise-Ticket-Management</b></a><br>
       Internal ticketing tool with .NET microservices (gateway, identity, teams, tickets) and an Angular front end.<br>
       <sub>.NET · Angular · Terraform · Docker</sub>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BrunoLoureirooo/ProjetoFinal-Recrutamento"><b>ProjetoFinal-Recrutamento</b></a><br>
-      Final Software Engineering degree project, built in partnership with Trigénius.<br>
-      <sub>C#</sub>
     </td>
   </tr>
   <tr>
@@ -75,18 +63,10 @@ After being a full stack developer for about a year, I decided to abandon my sta
       <sub>Astro · Preact · TypeScript</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/BrunoLoureirooo/cswap-wrappers"><b>cswap-wrappers</b></a><br>
-      Auto-switches between two Claude Code accounts, with a hook that resumes the session after a rate-limit swap.<br>
-      <sub>Python · launchd</sub>
+      <a href="https://github.com/BrunoLoureirooo/Arch-Linux-Config"><b>Arch-Linux-Config</b></a><br>
+      Dotfiles for my Arch Linux configuration, managed with chezmoi and covered by unit tests.<br>
+      <sub>chezmoi · Hyprland · Quickshell · Neovim · kitty</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/BrunoLoureirooo/claude-goat"><b>claude-goat</b></a><br>
-      Script to quickly set up Claude Code and initialise new projects.<br>
-      <sub>Node</sub>
-    </td>
-    <td width="50%"></td>
   </tr>
 </table>
 
