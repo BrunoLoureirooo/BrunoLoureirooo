@@ -22,10 +22,10 @@ After being a full stack developer for about a year, I decided to abandon my sta
 <div align="center">
 
 **Languages**<br>
-<img src="https://skillicons.dev/icons?i=cs,py,java,ts&perline=4" alt="C#, Python, Java, TypeScript">
+<img src="https://skillicons.dev/icons?i=cs,py,ts&perline=4" alt="C#, Python, TypeScript">
 
 **Frameworks and tools**<br>
-<img src="https://skillicons.dev/icons?i=dotnet,angular,vue,astro,laravel&perline=5" alt=".NET, Angular, Vue, Astro, Laravel">
+<img src="https://skillicons.dev/icons?i=dotnet,angular,astro&perline=5" alt=".NET, Angular, Astro">
 
 **Platform and infrastructure**<br>
 <img src="https://skillicons.dev/icons?i=kubernetes,terraform,ansible,docker,cloudflare,aws&perline=6" alt="Kubernetes, Terraform, Ansible, Docker, Cloudflare, AWS"><img src="assets/argocd.svg" width="48" height="48" hspace="3" alt="ArgoCD"><img src="assets/helm.svg" width="48" height="48" hspace="3" alt="Helm">
